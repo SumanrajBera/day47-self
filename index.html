@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sumanraj Bera">
+    <meta name="description" content="This repository is for creating a password generator challenge from Frontend Mentor.">
+    <title>Password Generator</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Password Generator</h1>
+        <div class="generatedPass">
+            <input type="text" value="PAB4xgh123" id="pass" disabled>
+            <button class="copy"><i class="ri-file-copy-line"></i></button>
+        </div>
+
+        <div class="customisation">
+            <div class="inp1">
+                <h3>
+                    <span>Character Length</span>
+                    <span class="length">0</span>
+                </h3>
+
+                <input type="range" name="" id="" min="4" max="20" step="1" value="6">
+            </div>
+
+            <div class="inp2">
+                <div class="checkbox" id="upperBox" data-key="upper"><i class="ri-check-fill"></i></div>
+                <p class="upper">Include Uppercase Letters</p>
+            </div>
+
+            <div class="inp3">
+                <div class="checkbox" id="lowerBox" data-key="lower"><i class="ri-check-fill"></i></div>
+                <p class="lower">Include Lowercase Letters</p>
+            </div>
+
+            <div class="inp3">
+                <div class="checkbox" id="numBox" data-key="num"><i class="ri-check-fill"></i></div>
+                <p class="num">Include Numbers</p>
+            </div>
+
+            <div class="inp4">
+                <div class="checkbox" id="symbolBox" data-key="symbol"><i class="ri-check-fill"></i></div>
+                <p class="symbol">Include Symbols</p>
+            </div>
+
+            <div class="displayStrength">
+                <p class="title">Strength</p>
+
+                <div class="strength">
+                    <p></p>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+
+            <button class="generate">Generate</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

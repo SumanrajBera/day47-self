@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+main h1 {
+  font-size: 1.5rem;
+}
+main .generatedPass {
+  background-color: #24232A;
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+main .generatedPass input {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: #fff;
+}
+main .generatedPass button {
+  background-color: transparent;
+  -webkit-tap-highlight-color: transparent;
+  border: 0;
+  outline: 0;
+  color: #A5FFAF;
+  cursor: pointer;
+  font-size: 1.2rem;
+  opacity: 0.7;
+}
+main .generatedPass button:hover {
+  opacity: 1;
+}
+main .customisation {
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+  background-color: #24232A;
+}
+main .customisation .inp1 h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+main .customisation .inp1 h3 .length {
+  color: #A5FFAF;
+  font-size: 1.5rem;
+}
+main .customisation .inp1 input {
+  width: 100%;
+  margin-block: 1rem;
+}
+main .customisation .inp2,
+main .customisation .inp3,
+main .customisation .inp4,
+main .customisation .inp5 {
+  -webkit-tap-highlight-color: transparent;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+main .customisation .inp2 .checkbox,
+main .customisation .inp3 .checkbox,
+main .customisation .inp4 .checkbox,
+main .customisation .inp5 .checkbox {
+  width: 20px;
+  aspect-ratio: 1/1;
+  font-size: 0.9rem;
+  font-weight: 900;
+  color: #24232A;
+  display: grid;
+  place-items: center;
+  border: 1px solid #A5FFAF;
+  border-radius: 0.2rem;
+  cursor: pointer;
+}
+main .customisation .inp2 .active,
+main .customisation .inp3 .active,
+main .customisation .inp4 .active,
+main .customisation .inp5 .active {
+  background-color: #A5FFAF;
+}
+main .customisation .inp2 p,
+main .customisation .inp3 p,
+main .customisation .inp4 p,
+main .customisation .inp5 p {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  cursor: pointer;
+}
+main .customisation .displayStrength {
+  background-color: black;
+  padding: 1rem;
+  margin-block: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+}
+main .customisation .displayStrength .title {
+  text-transform: uppercase;
+  opacity: 0.7;
+  letter-spacing: 2px;
+}
+main .customisation .displayStrength .strength {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+main .customisation .displayStrength .strength p {
+  position: relative;
+  top: 50%;
+  transform: translateY(-70%);
+  margin-right: 0.4rem;
+  line-height: 1;
+  text-transform: capitalize;
+  font-style: italic;
+}
+main .customisation .displayStrength .strength .bar {
+  width: 10px;
+  height: 100%;
+  border: 2px solid white;
+}
+main .customisation .generate {
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 1rem;
+  background-color: #A5FFAF;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
